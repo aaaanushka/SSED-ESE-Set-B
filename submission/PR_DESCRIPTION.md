@@ -5,6 +5,7 @@
 - **Project Title:** Deployment and Monitoring of an Online Food Ordering System (SSED ESE Set B)
 - **Fork Repository:** https://github.com/aaaanushka/SSED-ESE-Set-B
 - **Upstream Target:** https://github.com/atindeRR/SSED-ESE-Set-B *(Note: General Instruction #9 in the starter README references "Set A", whereas this repository and assessment are Set B; PR targets Set B as required.)*
+- **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/110
 
 ---
 
@@ -13,7 +14,7 @@
 - **Docker Hub Images:**
   - Backend: `anushkajai/food-ordering-backend:latest` (https://hub.docker.com/r/anushkajai/food-ordering-backend)
   - Frontend: `anushkajai/food-ordering-frontend:latest` (https://hub.docker.com/r/anushkajai/food-ordering-frontend)
-- **Kubernetes Cluster:** Kind cluster `kind-ssed-lab` (`v1.37.0`)
+- **Kubernetes Cluster:** Kind cluster `ssed-lab` (`v1.37.0`)
 - **Namespaces:** `food-ordering` (application) and `monitoring` (Prometheus, kube-state-metrics, Grafana)
 - **Application URLs (NodePort `30080` / `kubectl port-forward`):**
   - Frontend (`Campus Eats` Angular UI): `http://localhost:8088` (NodePort `30080`)

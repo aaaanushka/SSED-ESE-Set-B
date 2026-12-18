@@ -16,6 +16,11 @@
     font-size: 10.5pt;
     margin: 0;
   }
+  a {
+    color: #9a3412;
+    text-decoration: underline;
+    word-break: break-all;
+  }
   .cover {
     min-height: 245mm;
     display: flex;
@@ -23,7 +28,7 @@
     justify-content: space-between;
     border: 1.5px solid #cbd5e1;
     border-radius: 10px;
-    padding: 28px 32px;
+    padding: 24px 28px;
     background: linear-gradient(180deg, #fff7ed 0%, #ffffff 42%);
     page-break-after: always;
   }
@@ -32,23 +37,23 @@
     background: #9a3412;
     color: #fff;
     font-weight: 700;
-    font-size: 9.5pt;
+    font-size: 9pt;
     letter-spacing: 0.06em;
-    padding: 6px 12px;
+    padding: 5px 11px;
     border-radius: 6px;
     text-transform: uppercase;
   }
   .cover h1 {
-    font-size: 24pt;
+    font-size: 22pt;
     color: #7c2d12;
-    margin: 18px 0 8px 0;
+    margin: 14px 0 6px 0;
     line-height: 1.2;
   }
   .cover h2 {
-    font-size: 13pt;
+    font-size: 12pt;
     font-weight: 500;
     color: #475569;
-    margin: 0 0 24px 0;
+    margin: 0 0 16px 0;
     border: none;
     padding: 0;
   }
@@ -56,29 +61,49 @@
     background: #ffffff;
     border: 1px solid #fed7aa;
     border-radius: 8px;
-    padding: 18px 20px;
-    margin: 16px 0;
+    padding: 12px 16px;
+    margin: 10px 0;
   }
   .meta-grid {
     width: 100%;
     border-collapse: collapse;
+    font-size: 9.5pt;
   }
   .meta-grid td {
-    padding: 7px 10px;
+    padding: 5px 8px;
     border-bottom: 1px solid #f1f5f9;
     vertical-align: top;
   }
   .meta-grid td:first-child {
-    width: 34%;
+    width: 31%;
     font-weight: 700;
     color: #334155;
   }
+  table.links-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 12px 0;
+    font-size: 8.6pt;
+    background: #ffffff;
+  }
+  table.links-table th, table.links-table td {
+    border: 1px solid #fed7aa;
+    padding: 4px 6px;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.links-table th {
+    background: #7c2d12;
+    color: #ffffff;
+    font-weight: 600;
+  }
+  table.links-table tr:nth-child(even) { background: #fffaf5; }
   .note-box {
     background: #f8fafc;
     border-left: 4px solid #ea580c;
-    padding: 10px 14px;
-    margin: 12px 0;
-    font-size: 9.5pt;
+    padding: 8px 12px;
+    margin: 10px 0;
+    font-size: 9pt;
   }
   h2 {
     color: #9a3412;
@@ -103,7 +128,7 @@
     padding: 1px 5px;
     border-radius: 4px;
     font-family: Consolas, monospace;
-    font-size: 9pt;
+    font-size: 8.8pt;
     color: #0f172a;
   }
   pre {
@@ -157,7 +182,7 @@
   }
   .shot img {
     width: 100%;
-    max-height: 155mm;
+    max-height: 140mm;
     object-fit: contain;
     display: block;
     border-radius: 4px;
@@ -186,20 +211,33 @@
         <tr><td>University Roll Number</td><td><strong>202401100400044</strong></td></tr>
         <tr><td>Course / Paper</td><td>System Software &amp; Engineering DevOps (SSED — AI316B), Set B</td></tr>
         <tr><td>Maximum Marks</td><td>100 Marks (Q1: 50 Marks + Q2: 50 Marks)</td></tr>
-        <tr><td>Student GitHub Fork</td><td>https://github.com/aaaanushka/SSED-ESE-Set-B</td></tr>
-        <tr><td>Upstream Repository</td><td>https://github.com/atindeRR/SSED-ESE-Set-B</td></tr>
-        <tr><td>Pull Request URL</td><td>Pending creation at https://github.com/atindeRR/SSED-ESE-Set-B/compare/master...aaaanushka:SSED-ESE-Set-B:master?expand=1</td></tr>
-        <tr><td>Docker Hub Images</td><td><code>anushkajai/food-ordering-backend:latest</code><br><code>anushkajai/food-ordering-frontend:latest</code></td></tr>
-        <tr><td>Cluster Environment</td><td>Kind Cluster <code>kind-ssed-lab</code> (Kubernetes v1.37.0, WSL2 Ubuntu + Docker Desktop 29.9.3)</td></tr>
+        <tr><td>Cluster Environment</td><td>Kind Cluster <code>ssed-lab</code> (Kubernetes v1.37.0, WSL2 Ubuntu + Docker Desktop 29.9.3)</td></tr>
       </table>
     </div>
 
+    
+<table class="links-table">
+  <thead>
+    <tr><th>Resource</th><th>Clickable URL</th><th>Details</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Student GitHub Fork</td><td><a href="https://github.com/aaaanushka/SSED-ESE-Set-B">https://github.com/aaaanushka/SSED-ESE-Set-B</a></td><td>Completed source, manifests &amp; evidence</td></tr>
+    <tr><td>Upstream Pull Request</td><td><a href="https://github.com/atindeRR/SSED-ESE-Set-B/pull/110">https://github.com/atindeRR/SSED-ESE-Set-B/pull/110</a></td><td>Target: <a href="https://github.com/atindeRR/SSED-ESE-Set-B">atindeRR/SSED-ESE-Set-B</a></td></tr>
+    <tr><td>Docker Hub (Backend)</td><td><a href="https://hub.docker.com/r/anushkajai/food-ordering-backend">https://hub.docker.com/r/anushkajai/food-ordering-backend</a></td><td><code>anushkajai/food-ordering-backend:latest</code></td></tr>
+    <tr><td>Docker Hub (Frontend)</td><td><a href="https://hub.docker.com/r/anushkajai/food-ordering-frontend">https://hub.docker.com/r/anushkajai/food-ordering-frontend</a></td><td><code>anushkajai/food-ordering-frontend:latest</code></td></tr>
+    <tr><td>Frontend App (Campus Eats)</td><td><a href="http://localhost:8088">http://localhost:8088</a></td><td>Kubernetes NodePort <code>30080</code> / port-forward</td></tr>
+    <tr><td>Backend API &amp; Actuator</td><td><a href="http://localhost:8089/actuator/health">http://localhost:8089</a></td><td><code>/api/menu</code>, <code>/api/orders</code>, <code>/health</code>, <code>/actuator/prometheus</code></td></tr>
+    <tr><td>Prometheus UI</td><td><a href="http://localhost:9090">http://localhost:9090</a></td><td>Scrape targets &amp; PromQL graph explorer</td></tr>
+    <tr><td>Grafana UI</td><td><a href="http://localhost:3001">http://localhost:3001</a></td><td>Use locally configured Grafana credentials</td></tr>
+  </tbody>
+</table>
+
     <div class="note-box">
-      <strong>Upstream Specification Note:</strong> General Instruction #9 in the supplied starter <code>README.md</code> references "Set A", whereas this repository and examination paper are <strong>Set B</strong> (<code>atindeRR/SSED-ESE-Set-B</code>). All implementation, documentation, and Pull Request submission target the Set B repository.
+      <strong>Upstream Specification Note:</strong> General Instruction #9 in the supplied starter <code>README.md</code> references "Set A", whereas this repository and examination paper are <strong>Set B</strong> (<code>atindeRR/SSED-ESE-Set-B</code>). All implementation, documentation, and Pull Request #110 target the Set B repository.
     </div>
   </div>
-  <div style="font-size:9pt;color:#64748b;border-top:1px solid #e2e8f0;padding-top:10px;">
-    Submitted for End-Semester Examination Evaluation (Moodle &amp; GitHub Pull Request) &bull; All 22 screenshots captured genuinely from live cluster execution.
+  <div style="font-size:8.8pt;color:#64748b;border-top:1px solid #e2e8f0;padding-top:8px;">
+    Submitted for End-Semester Examination Evaluation (Moodle &amp; GitHub Pull Request #110) &bull; All 22 screenshots captured genuinely from live cluster execution.
   </div>
 </section>
 
@@ -211,7 +249,7 @@
 </ul>
 
 <h2>2. Application &amp; Monitoring Architecture</h2>
-<p>The system operates across two Kubernetes namespaces inside <code>kind-ssed-lab</code>:</p>
+<p>The system operates across two Kubernetes namespaces inside Kind cluster <code>ssed-lab</code>:</p>
 <ul>
   <li><strong><code>food-ordering</code> namespace:</strong>
     <ul>
@@ -224,7 +262,7 @@
     <ul>
       <li><code>prometheus</code> (<code>v2.55.1</code>, ClusterIP <code>9090</code>): Scrapes <code>backend.food-ordering.svc.cluster.local:8080/actuator/prometheus</code> and <code>kube-state-metrics.monitoring.svc.cluster.local:8080/metrics</code> every <code>15s</code>.</li>
       <li><code>kube-state-metrics</code> (<code>v2.13.0</code>): Exposes Kubernetes Pod readiness metrics (<code>kube_pod_status_ready</code>).</li>
-      <li><code>grafana</code> (<code>11.3.0</code>, ClusterIP <code>3000</code>): Pre-provisioned Prometheus data source, 4-panel dashboard JSON, and Unified Alerting rule.</li>
+      <li><code>grafana</code> (<code>11.3.0</code>, ClusterIP <code>3000</code>): Pre-provisioned Prometheus data source, 4-panel dashboard JSON, and Unified Alerting rule (sign in using locally configured credentials).</li>
     </ul>
   </li>
 </ul>
@@ -238,7 +276,7 @@
 
 <h2>4. Kubernetes Implementation &amp; Application Verification (Q1 — Part B)</h2>
 <ul>
-  <li>Applied manifests <code>k8s/00-namespace.yaml</code> through <code>k8s/07-ingress.yaml</code> on <code>kind-ssed-lab</code>.</li>
+  <li>Applied manifests <code>k8s/00-namespace.yaml</code> through <code>k8s/07-ingress.yaml</code> on Kind cluster <code>ssed-lab</code>.</li>
   <li>All 3 application Pods and all 3 monitoring Pods reached <code>1/1 Running</code> with <code>0</code> restarts.</li>
   <li><code>mysql-pvc</code> bound dynamically via <code>rancher.io/local-path</code> (<code>1Gi</code>).</li>
   <li>Verified live responses via <code>kubectl port-forward</code>: <code>GET /api/menu</code> returned 3 menu items, <code>POST /api/orders</code> returned <code>FOOD-...</code> confirmation, and <code>GET /actuator/health</code> returned <code>status: UP</code> with <code>db.details.database: MySQL</code>.</li>
@@ -529,15 +567,26 @@ sum(rate(http_server_requests_seconds_count{status=~"5.."}[5m]))</pre>
   </figure>
 
 
+<div class="pb"></div>
 <h2>10. Submission Links &amp; Conclusion</h2>
-<ul>
-  <li><strong>Student Name:</strong> Anushka Jaiswal &nbsp;|&nbsp; <strong>University Roll Number:</strong> 202401100400044</li>
-  <li><strong>GitHub Fork Repository:</strong> https://github.com/aaaanushka/SSED-ESE-Set-B</li>
-  <li><strong>Upstream Target Repository (Set B):</strong> https://github.com/atindeRR/SSED-ESE-Set-B</li>
-  <li><strong>Pull Request URL:</strong> Pending creation at https://github.com/atindeRR/SSED-ESE-Set-B/compare/master...aaaanushka:SSED-ESE-Set-B:master?expand=1</li>
-  <li><strong>Docker Hub Repositories:</strong> <code>anushkajai/food-ordering-backend:latest</code>, <code>anushkajai/food-ordering-frontend:latest</code></li>
-</ul>
-<p><strong>Conclusion:</strong> All requirements across Q1 (50 marks) and Q2 (50 marks) of the SSED ESE Set B examination were implemented, deployed on Kubernetes, tested end-to-end with live traffic and controlled latency bursts, and verified with genuine cluster evidence.</p>
+<p><strong>Student Name:</strong> Anushka Jaiswal &nbsp;|&nbsp; <strong>University Roll Number:</strong> 202401100400044</p>
+
+<table class="links-table">
+  <thead>
+    <tr><th>Resource</th><th>Clickable URL</th><th>Details</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Student GitHub Fork</td><td><a href="https://github.com/aaaanushka/SSED-ESE-Set-B">https://github.com/aaaanushka/SSED-ESE-Set-B</a></td><td>Completed source, manifests &amp; evidence</td></tr>
+    <tr><td>Upstream Pull Request</td><td><a href="https://github.com/atindeRR/SSED-ESE-Set-B/pull/110">https://github.com/atindeRR/SSED-ESE-Set-B/pull/110</a></td><td>Target: <a href="https://github.com/atindeRR/SSED-ESE-Set-B">atindeRR/SSED-ESE-Set-B</a></td></tr>
+    <tr><td>Docker Hub (Backend)</td><td><a href="https://hub.docker.com/r/anushkajai/food-ordering-backend">https://hub.docker.com/r/anushkajai/food-ordering-backend</a></td><td><code>anushkajai/food-ordering-backend:latest</code></td></tr>
+    <tr><td>Docker Hub (Frontend)</td><td><a href="https://hub.docker.com/r/anushkajai/food-ordering-frontend">https://hub.docker.com/r/anushkajai/food-ordering-frontend</a></td><td><code>anushkajai/food-ordering-frontend:latest</code></td></tr>
+    <tr><td>Frontend App (Campus Eats)</td><td><a href="http://localhost:8088">http://localhost:8088</a></td><td>Kubernetes NodePort <code>30080</code> / port-forward</td></tr>
+    <tr><td>Backend API &amp; Actuator</td><td><a href="http://localhost:8089/actuator/health">http://localhost:8089</a></td><td><code>/api/menu</code>, <code>/api/orders</code>, <code>/health</code>, <code>/actuator/prometheus</code></td></tr>
+    <tr><td>Prometheus UI</td><td><a href="http://localhost:9090">http://localhost:9090</a></td><td>Scrape targets &amp; PromQL graph explorer</td></tr>
+    <tr><td>Grafana UI</td><td><a href="http://localhost:3001">http://localhost:3001</a></td><td>Use locally configured Grafana credentials</td></tr>
+  </tbody>
+</table>
+<p><strong>Conclusion:</strong> All requirements across Q1 (50 marks) and Q2 (50 marks) of the SSED ESE Set B examination were implemented, deployed on Kind cluster <code>ssed-lab</code>, tested end-to-end with live traffic and controlled latency bursts, verified with genuine cluster evidence, and submitted via Pull Request #110.</p>
 
 </body>
 </html>

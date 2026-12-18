@@ -22,7 +22,7 @@ Customers can browse a demo food menu (`GET /api/menu`) and submit demo orders (
 
 ```text
                         ┌──────────────────────────────────────────────┐
-                        │        Kind Cluster: kind-ssed-lab           │
+                        │           Kind Cluster: ssed-lab               │
                         │                                              │
   Browser / curl        │   Namespace: food-ordering                   │
   localhost:8088 ───────┼──► Service: frontend (NodePort 30080)        │
@@ -65,7 +65,7 @@ Customers can browse a demo food menu (`GET /api/menu`) and submit demo orders (
 | Backend | Java Spring Boot + Actuator + Micrometer + JDBC | Java `17`, Spring Boot `3.3.5`, `maven:3.9.9-eclipse-temurin-17-alpine`, `eclipse-temurin:17-jre-alpine` |
 | Database | MySQL | `mysql:8.0` (`mysql-connector-j`) |
 | Containerization | Docker & Docker Compose | Docker `29.9.3`, Compose `v5.7.0` |
-| Orchestration | Kubernetes (Kind) | `kind-ssed-lab` (`v1.37.0`), `rancher.io/local-path` StorageClass (`standard`) |
+| Orchestration | Kubernetes (Kind) | `ssed-lab` (`v1.37.0`), `rancher.io/local-path` StorageClass (`standard`) |
 | Monitoring | Prometheus + kube-state-metrics | `quay.io/prometheus/prometheus:v2.55.1`, `kube-state-metrics:v2.13.0` |
 | Visualization & Alerting | Grafana Unified Alerting | `grafana/grafana:11.3.0` |
 
@@ -75,7 +75,7 @@ Customers can browse a demo food menu (`GET /api/menu`) and submit demo orders (
 
 - Docker Desktop / Docker Engine with `docker build`, `docker compose`, and `docker push`
 - Docker Hub account (`anushkajai`) authenticated via `docker login`
-- Kubernetes cluster (tested on WSL2 Ubuntu with Kind cluster `kind-ssed-lab`)
+- Kubernetes cluster (tested on WSL2 Ubuntu with Kind cluster `ssed-lab`)
 - `kubectl` configured against the active cluster context
 
 ---
@@ -225,7 +225,7 @@ All application resources reside in namespace **`food-ordering`** ([k8s/00-names
 
 ## 10. Application Access URLs
 
-Because the existing `kind-ssed-lab` control-plane container only maps `127.0.0.1:41253->6443/tcp` on the host, services are accessed locally using `kubectl port-forward` alongside `NodePort 30080`:
+Because the existing Kind cluster `ssed-lab` control-plane container only maps `127.0.0.1:41253->6443/tcp` on the host, services are accessed locally using `kubectl port-forward` alongside `NodePort 30080`:
 
 ```bash
 kubectl port-forward --address 0.0.0.0 -n food-ordering svc/frontend 8088:80
@@ -239,7 +239,7 @@ kubectl port-forward --address 0.0.0.0 -n monitoring svc/grafana 3001:3000
 | Frontend UI (Campus Eats) | http://localhost:8088 | Also exposed via `NodePort 30080` |
 | Backend API & Actuator | http://localhost:8089 | Also proxied through frontend `/api/`, `/health`, `/actuator/` |
 | Prometheus UI | http://localhost:9090 | Targets & PromQL Graph |
-| Grafana UI | http://localhost:3001 | Credentials: `admin` / `admin` (change in production) |
+| Grafana UI | http://localhost:3001 | Sign in using locally configured Grafana credentials |
 
 ---
 
@@ -407,4 +407,4 @@ All 22 genuine screenshots are stored in [submission/evidence/](file:///c:/Users
 
 - **Fork Repository:** https://github.com/aaaanushka/SSED-ESE-Set-B
 - **Upstream Target (Set B):** https://github.com/atindeRR/SSED-ESE-Set-B
-- **Pull Request URL:** *(Added upon PR creation in Phase 11)*
+- **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/110
